@@ -1,105 +1,106 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#6849d8">
-<title>NUBIYA — Pequeñas mentes. Grandes aventuras.</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NUBIYA WORLD: colores, imaginación y aventuras para pequeños exploradores.">
+<title>NUBIYA WORLD - A World of Colors</title>
 <style>
-:root{--violet:#6849d8;--yellow:#ffcb36;--sky:#26bfe0;--coral:#ff6689;--green:#55c98a;--cream:#fff0ce;--ink:#29234b;--paper:#fffdf8}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#f4efff,#fff8e8 55%,#eafaff);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:var(--ink)}
-button{font:inherit;cursor:pointer;border:0}.wrap{max-width:1100px;margin:auto;padding:18px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 4px 18px}.logo{display:flex;align-items:center;gap:10px;font-weight:1000;font-size:1.7rem;letter-spacing:1px;color:var(--violet)}.logo-mark{width:43px;height:43px;border-radius:15px;background:var(--yellow);display:grid;place-items:center;font-size:1.5rem;box-shadow:0 5px 0 #e4a91a}.pill{background:#fff;border:1px solid #eee5ff;border-radius:99px;padding:9px 14px;font-weight:800;color:var(--violet)}
-.hero{background:linear-gradient(115deg,#6849d8,#9278ef);border-radius:30px;padding:clamp(22px,5vw,48px);color:white;display:grid;grid-template-columns:1.4fr .8fr;gap:16px;align-items:center;box-shadow:0 14px 35px #6849d82b;overflow:hidden}.hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.02;margin:8px 0 12px}.hero p{font-size:1.08rem;line-height:1.5;max-width:540px;color:#f1edff}.hero-art{font-size:clamp(6rem,15vw,10rem);text-align:center;filter:drop-shadow(0 12px 4px #39218b55)}.eyebrow{font-size:.78rem;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#ffdf75}.cta{background:var(--yellow);color:#45320a;padding:13px 20px;border-radius:15px;font-weight:1000;box-shadow:0 4px 0 #d8a51e}.section{margin:28px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin-bottom:14px}.section h2{font-size:1.45rem;margin:0}.muted{color:#766f91}.age-row{display:flex;gap:10px;flex-wrap:wrap}.age{background:white;border:2px solid #e9e2fb;border-radius:16px;padding:12px 17px;font-weight:900;color:var(--violet)}.age.active{background:var(--violet);color:white;border-color:var(--violet);box-shadow:0 4px 0 #4b32a9}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.activity{background:white;border:1px solid #eee8fa;border-radius:22px;padding:18px;text-align:left;box-shadow:0 7px 20px #38216b0b;transition:.15s;min-height:165px;color:var(--ink)}.activity:hover{transform:translateY(-3px);box-shadow:0 12px 24px #38216b17}.activity .emoji{font-size:2.3rem;display:block;margin-bottom:9px}.activity strong{font-size:1.1rem;display:block}.activity small{color:#766f91;display:block;margin-top:5px;line-height:1.35}
-.panel{display:none;background:white;border:1px solid #eee8fa;border-radius:26px;padding:clamp(18px,4vw,32px);box-shadow:0 10px 28px #38216b12;margin:22px 0}.panel.show{display:block}.panel-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.back{background:#f1edff;color:var(--violet);font-weight:900;border-radius:12px;padding:10px 14px}.progress{height:9px;background:#eee9fa;border-radius:99px;margin:18px 0;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:99px;transition:width .25s}.question{text-align:center;padding:12px 0}.question .big{font-size:clamp(3.5rem,12vw,6rem);margin:12px}.question h2{font-size:clamp(1.35rem,4vw,2rem)}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:560px;margin:18px auto}.answer{padding:15px;background:#f6f2ff;border:2px solid #e8e0ff;border-radius:16px;font-weight:900;color:var(--violet);font-size:1.1rem}.answer:hover{background:#eee7ff}.feedback{min-height:32px;text-align:center;font-weight:900;font-size:1.1rem}.next{display:block;margin:12px auto 0;background:var(--green);color:#123e2b;border-radius:14px;padding:12px 22px;font-weight:1000}.next:disabled{opacity:.4;cursor:not-allowed}
-footer{margin:35px 0 12px;text-align:center;color:#827b98;font-size:.9rem}.parent{background:#fff8e7;border:1px solid #f5e5b8;border-radius:18px;padding:16px;line-height:1.5}.stars{font-weight:1000;color:#9a6b00}
-@media(max-width:720px){.hero{grid-template-columns:1fr}.hero-art{display:none}.grid{grid-template-columns:repeat(2,1fr)}header{align-items:flex-start}.pill{font-size:.8rem}}
-@media(max-width:430px){.grid{grid-template-columns:1fr 1fr;gap:9px}.activity{padding:14px;min-height:145px}.activity .emoji{font-size:2rem}.activity strong{font-size:1rem}.answers{gap:8px}.answer{padding:13px 8px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#fffaf0;color:#29344c}
+header{background:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;font-weight:900;color:#7253bd}
+nav a{color:#39445c;text-decoration:none;font-weight:bold;margin:8px}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(135deg,#d8f4ff,#fff0d9,#f1e4ff)}
+.hero h1{font-size:clamp(38px,8vw,65px);color:#654bb0;margin:15px 0}
+.hero p{font-size:19px;line-height:1.7;max-width:700px;margin:15px auto}
+.tag{font-weight:bold;letter-spacing:3px;color:#d58b54}
+.friends{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:35px auto}
+.friend{background:white;border-radius:25px;padding:22px 15px;width:155px;box-shadow:0 10px 25px #00000012}
+.face{font-size:75px}
+.friend h3{color:#654bb0;margin:10px 0}
+.friend p{font-size:14px;margin:0}
+.button{display:inline-block;background:#7256c5;color:white;padding:15px 27px;border-radius:30px;text-decoration:none;font-weight:bold;margin:12px}
+section{text-align:center;padding:60px 20px}
+h2{font-size:32px;color:#654bb0}
+.description{max-width:700px;margin:auto;line-height:1.8}
+.book{background:white;max-width:650px;margin:auto;padding:35px 22px;border-radius:28px;box-shadow:0 10px 30px #00000012}
+.book-icon{font-size:75px}
+.book p{line-height:1.7}
+.pill{display:inline-block;background:#fff0d9;padding:10px 16px;border-radius:20px;margin:5px;font-weight:bold}
+.languages{background:#f1eaff}
+footer{background:#29344c;color:white;text-align:center;padding:35px 20px}
+footer p{line-height:1.7}
+@media(max-width:500px){header{justify-content:center;text-align:center}nav{width:100%}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><div class="logo"><span class="logo-mark">☁️</span>NUBIYA</div><div class="pill">⭐ <span id="stars">0</span> estrellas</div></header>
-<section class="hero" id="home">
- <div><div class="eyebrow">Aprender es una aventura</div><h1>¡Hola, pequeño explorador!</h1><p>Descubre colores, letras, números y animales jugando con tus amigos de NUBIYA.</p><button class="cta" onclick="document.getElementById('activities').scrollIntoView({behavior:'smooth'})">¡Vamos a jugar! ✨</button></div>
- <div class="hero-art" aria-hidden="true">🦁</div>
-</section>
-<section class="section">
- <div class="section-head"><h2>¿Cuántos años tienes?</h2><span class="muted">Elegimos juegos a tu medida</span></div>
- <div class="age-row"><button class="age active" data-age="3-5" onclick="setAge('3-5')">3 a 5 años</button><button class="age" data-age="6-8" onclick="setAge('6-8')">6 a 8 años</button></div>
-</section>
-<section class="section" id="activities">
- <div class="section-head"><h2>Elige tu aventura</h2><span class="muted">¡Tú puedes!</span></div>
- <div class="grid">
-  <button class="activity" onclick="start('colors')"><span class="emoji">🎨</span><strong>Colores mágicos</strong><small>Reconoce colores y objetos.</small></button>
-  <button class="activity" onclick="start('letters')"><span class="emoji">🔤</span><strong>Las letras</strong><small>Descubre letras y palabras.</small></button>
-  <button class="activity" onclick="start('numbers')"><span class="emoji">🔢</span><strong>Números divertidos</strong><small>Cuenta y elige la respuesta.</small></button>
-  <button class="activity" onclick="start('animals')"><span class="emoji">🐾</span><strong>Amigos animales</strong><small>Conoce a nuestros amigos.</small></button>
-  <button class="activity" onclick="start('shapes')"><span class="emoji">🔺</span><strong>Formas y figuras</strong><small>Observa y reconoce formas.</small></button>
-  <button class="activity" onclick="start('memory')"><span class="emoji">🧠</span><strong>Memoria brillante</strong><small>Entrena tu memoria visual.</small></button>
- </div>
-</section>
-<section class="panel" id="game">
- <div class="panel-top"><button class="back" onclick="closeGame()">← Actividades</button><span class="stars">⭐ <span id="round">1</span>/5</span></div>
- <div class="progress"><div class="bar" id="bar"></div></div>
- <div class="question"><div class="big" id="promptEmoji">🌈</div><h2 id="prompt">¿Cuál es el color rojo?</h2></div>
- <div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div>
- <button class="next" id="next" onclick="nextQuestion()" disabled>Siguiente ➜</button>
-</section>
-<section class="section parent">
- <strong>💛 Un espacio pensado para aprender jugando</strong><br>
- NUBIYA es un prototipo educativo. Las actividades de esta versión funcionan en el navegador y no solicitan nombre, correo ni datos personales. El progreso y las estrellas se mantienen solo mientras esta página está abierta.
-</section>
-<footer>© NUBIYA · Little minds. Big adventures. <br>Prototipo educativo · Versión 2</footer>
+
+<header>
+<div class="logo">🌈 NUBIYA WORLD</div>
+<nav>
+<a href="#amigos">Amigos</a>
+<a href="#libro">Libro</a>
+<a href="#idiomas">English</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div class="tag">A WORLD OF COLORS & IMAGINATION</div>
+<h1>¡Bienvenidos a NUBIYA WORLD!</h1>
+<p>Un universo mágico donde la imaginación no tiene límites. Aprende, crea, colorea y descubre aventuras con nuestros pequeños exploradores.</p>
+
+<div class="friends" id="amigos">
+<div class="friend">
+<div class="face">🐵</div>
+<h3>MONO</h3>
+<p>Curioso y divertido</p>
 </div>
-<script>
-let age='3-5', current=[], idx=0, score=0, stars=0, answered=false;
-const banks={
- colors:[
-  {e:'🍓',q:'¿De qué color es la fresa?',a:['Rojo','Azul','Verde','Amarillo'],c:0},
-  {e:'🍌',q:'¿De qué color es el plátano?',a:['Morado','Amarillo','Azul','Rojo'],c:1},
-  {e:'🌿',q:'¿De qué color son las hojas?',a:['Rosa','Naranja','Verde','Negro'],c:2},
-  {e:'🌊',q:'¿Qué color tiene el mar en este dibujo?',a:['Azul','Rojo','Marrón','Rosa'],c:0},
-  {e:'☁️',q:'¿De qué color es esta nube?',a:['Verde','Blanca','Morada','Naranja'],c:1}],
- letters:[
-  {e:'🍎',q:'¿Con qué letra empieza “avión”?',a:['A','M','S','P'],c:0},
-  {e:'🐱',q:'¿Con qué letra empieza “gato”?',a:['L','G','T','B'],c:1},
-  {e:'🌙',q:'¿Con qué letra empieza “luna”?',a:['C','N','L','R'],c:2},
-  {e:'☀️',q:'¿Con qué letra empieza “sol”?',a:['S','D','F','A'],c:0},
-  {e:'🐘',q:'¿Con qué letra empieza “elefante”?',a:['O','E','I','U'],c:1}],
- numbers:[
-  {e:'🍎 🍎',q:'¿Cuántas manzanas hay?',a:['1','2','3','4'],c:1},
-  {e:'⭐ ⭐ ⭐',q:'¿Cuántas estrellas hay?',a:['2','4','3','5'],c:2},
-  {e:'🦋 🦋 🦋 🦋',q:'¿Cuántas mariposas hay?',a:['4','3','5','2'],c:0},
-  {e:'🐠',q:'¿Qué número representa un pez?',a:['3','2','1','4'],c:2},
-  {e:'🌼 🌼 🌼 🌼 🌼',q:'¿Cuántas flores hay?',a:['3','4','5','6'],c:2}],
- animals:[
-  {e:'🦁',q:'¿Qué animal hace “¡rugido!”?',a:['Gato','León','Pato','Pez'],c:1},
-  {e:'🐘',q:'¿Qué animal tiene una trompa larga?',a:['Elefante','Conejo','Oso','Caballo'],c:0},
-  {e:'🐸',q:'¿Qué animal salta y vive cerca del agua?',a:['Gallina','Tortuga','Rana','León'],c:2},
-  {e:'🦒',q:'¿Qué animal tiene el cuello muy largo?',a:['Jirafa','Perro','Gato','Oveja'],c:0},
-  {e:'🐧',q:'¿Qué animal es un ave que no vuela?',a:['Águila','Pingüino','Loro','Pato'],c:1}],
- shapes:[
-  {e:'🔺',q:'¿Qué figura ves?',a:['Círculo','Cuadrado','Triángulo','Estrella'],c:2},
-  {e:'🟡',q:'¿Qué figura es redonda?',a:['Círculo','Triángulo','Rectángulo','Rombo'],c:0},
-  {e:'🟥',q:'¿Cuántos lados tiene un cuadrado?',a:['3','4','5','2'],c:1},
-  {e:'⭐',q:'¿Qué figura brilla en el cielo?',a:['Óvalo','Rombo','Estrella','Cuadrado'],c:2},
-  {e:'❤️',q:'¿Qué forma tiene este símbolo?',a:['Corazón','Triángulo','Círculo','Rectángulo'],c:0}],
- memory:[
-  {e:'🐶 🐱 🐰',q:'¿Qué animal estaba en el centro?',a:['Perro','Gato','Conejo','León'],c:1},
-  {e:'🍎 🍌 🍇',q:'¿Qué fruta estaba al final?',a:['Manzana','Plátano','Uvas','Pera'],c:2},
-  {e:'🚗 🚲 🚌',q:'¿Qué vehículo estaba en el centro?',a:['Auto','Bicicleta','Bus','Avión'],c:1},
-  {e:'🌞 🌈 ☁️',q:'¿Qué dibujo estaba primero?',a:['Nube','Arcoíris','Sol','Luna'],c:2},
-  {e:'🐟 🐢 🐬',q:'¿Qué animal estaba al final?',a:['Pez','Tortuga','Delfín','Pulpo'],c:2}]
-};
-const titles={colors:'Colores mágicos',letters:'Las letras',numbers:'Números divertidos',animals:'Amigos animales',shapes:'Formas y figuras',memory:'Memoria brillante'};
-function setAge(v){age=v;document.querySelectorAll('.age').forEach(b=>b.classList.toggle('active',b.dataset.age===v))}
-function start(type){current=[...banks[type]];if(age==='6-8' && type==='numbers'){current=current.map((x,i)=>({...x,q:['Cuenta con atención: ¿cuántas manzanas hay?','Cuenta las estrellas. ¿Cuántas hay?','Cuenta las mariposas. ¿Cuántas hay?','¿Cuántos peces aparecen?','Cuenta las flores. ¿Cuántas hay?'][i]}))}
-idx=0;score=0;document.getElementById('game').classList.add('show');document.getElementById('activities').style.display='none';document.getElementById('game').scrollIntoView({behavior:'smooth'});render()}
-function render(){let q=current[idx];answered=false;document.getElementById('round').textContent=idx+1;document.getElementById('bar').style.width=(idx/5*100)+'%';document.getElementById('promptEmoji').textContent=q.e;document.getElementById('prompt').textContent=q.q;document.getElementById('feedback').textContent='';document.getElementById('next').disabled=true;document.getElementById('next').textContent=idx===4?'Ver resultado ⭐':'Siguiente ➜';let box=document.getElementById('answers');box.innerHTML='';q.a.forEach((a,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=a;b.onclick=()=>choose(i);box.appendChild(b)})}
-function choose(i){if(answered)return;answered=true;let q=current[idx],ok=i===q.c;document.querySelectorAll('.answer').forEach((b,j)=>{b.disabled=true;if(j===q.c)b.style.background='#dff8e9';if(j===i&&!ok)b.style.background='#ffe4eb'});if(ok){score++;stars++;document.getElementById('stars').textContent=stars;document.getElementById('feedback').textContent='¡Excelente! ¡Lo lograste! 🎉'}else{document.getElementById('feedback').textContent='¡Buen intento! La respuesta es '+q.a[q.c]+'. 💛'}document.getElementById('next').disabled=false}
-function nextQuestion(){if(idx<4){idx++;render()}else{document.getElementById('bar').style.width='100%';document.getElementById('promptEmoji').textContent=score>=4?'🏆':'🌟';document.getElementById('prompt').textContent='¡Aventura terminada! Conseguíste '+score+' de 5 respuestas correctas.';document.getElementById('answers').innerHTML='<p style="grid-column:1/-1;text-align:center;font-size:1.1rem">¡Sigue explorando y aprendiendo con NUBIYA!</p>';document.getElementById('feedback').textContent='';document.getElementById('next').textContent='Volver a actividades';document.getElementById('next').disabled=false;document.getElementById('next').onclick=closeGame}}
-function closeGame(){document.getElementById('game').classList.remove('show');document.getElementById('activities').style.display='';document.getElementById('activities').scrollIntoView({behavior:'smooth'});document.getElementById('next').onclick=nextQuestion}
-</script>
-</body></html>
+<div class="friend">
+<div class="face">🐼</div>
+<h3>PANDA</h3>
+<p>Dulce y creativo</p>
+</div>
+<div class="friend">
+<div class="face">🦁</div>
+<h3>LEÓN</h3>
+<p>Valiente y alegre</p>
+</div>
+</div>
+
+<a class="button" href="#libro">¡Comienza la aventura! ✨</a>
+</div>
+
+<section>
+<h2>Tres amigos, miles de aventuras</h2>
+<p class="description">El mono, el panda y el león te esperan para compartir historias, juegos y actividades que despiertan la creatividad de cada pequeño explorador.</p>
+</section>
+
+<section id="libro">
+<div class="book">
+<div class="book-icon">🎨📚</div>
+<h2>Mi mundo de colores</h2>
+<p>¡Nuestro primer libro digital para colorear!</p>
+<p>20 páginas llenas de diversión, creatividad e imaginación para pequeños artistas.</p>
+<span class="pill">🇪🇸 Español</span>
+<span class="pill">🇬🇧 English</span>
+<p><strong>PRÓXIMAMENTE</strong></p>
+<p>Muy pronto podrás descubrir nuestro primer libro digital.</p>
+</div>
+</section>
+
+<section class="languages" id="idiomas">
+<h2>Explore. Create. Dream.</h2>
+<p class="description">A world for little explorers everywhere. Discover, learn, play and imagine with NUBIYA WORLD.</p>
+<p><strong>Learn • Play • Imagine • Discover</strong></p>
+</section>
+</main>
+
+<footer>
+<div style="font-size:28px;font-weight:bold">🌈 NUBIYA WORLD</div>
+<p>A world of colors & imagination 💛</p>
+<p>© 2026 NUBIYA WORLD. All rights reserved.</p>
+</foo
